@@ -87,8 +87,8 @@
       en: "Private video and voice calls between two people, straight from one device to the other.",
       pt: "Chamadas de vídeo e voz entre duas pessoas, direto de um aparelho ao outro, com privacidade.",
       es: "Videollamadas y llamadas de voz privadas entre dos personas, directo de un equipo al otro." } },
-    { nome: "Alarme Google Agenda 2026", tipo: "app",
-      url: "https://www.linkedin.com/posts/aryribeiro_alarmegoogleagenda2026-googlecalendar-vercel-ugcPost-7481020636274851840-GLHx/", desc: {
+    { nome: "Alarme Google Agenda 2026", tipo: "app android",
+      url: "https://alarmegoogle.vercel.app/", desc: {
       en: "A real alarm for Google Calendar meetings, with secure Google sign-in, so you are never late again.",
       pt: "Um alarme de verdade para as reuniões do Google Agenda, com login seguro do Google, para não chegar atrasado.",
       es: "Una alarma de verdad para las reuniones de Google Calendar, con inicio de sesión seguro de Google." } },
