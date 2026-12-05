@@ -102,9 +102,9 @@
       pt: "Extensão do Firefox assinada pela Mozilla que transforma o áudio da aba em texto com IA, em 3 idiomas. Grátis, sem propaganda.",
       es: "Extensión de Firefox firmada por Mozilla que convierte el audio de la pestaña en texto con IA, en 3 idiomas. Gratis." } },
     { nome: "Spider", tipo: "jogo", url: "https://spider2026.vercel.app/", desc: {
-      en: "3D game: swing through the city with a cable launcher and stop the Saboteur at the top of the Central Tower.",
-      pt: "Jogo 3D: atravesse a cidade com um lançador de cabo e detenha o Sabotador no topo da Torre Central.",
-      es: "Juego 3D: recorre la ciudad con un lanzador de cable y detén al Saboteador en la cima de la Torre Central." } },
+      en: "3D Game: Web-swing through the city, scale buildings, and stop the Saboteur at the top of Central Tower.",
+      pt: "Game 3D: atravesse a cidade lançando teias, escalando prédios e detenha o Sabotador no topo da Torre Central.",
+      es: "Juego 3D: Recorre la ciudad lanzando telarañas, escala edificios y detén al Saboteador en lo alto de la Torre Central." } },
     { nome: "AWS Tetris Pro", tipo: "jogo", url: "https://tetris2026.vercel.app/", desc: {
       en: "Modern Tetris with 235 official AWS services and a Top 20 leaderboard.",
       pt: "Tetris moderno com 235 serviços oficiais da AWS e ranking Top 20.",
