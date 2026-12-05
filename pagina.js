@@ -26,7 +26,7 @@
       projeto2: "Jarvis, the AI assistant, speaks English, Portuguese and Spanish. When I'm available, it transfers the conversation to me; otherwise it takes a message and I reply on WhatsApp.",
       projeto3: "Real-time cost guardrails and an automatic budget circuit breaker keep the whole thing within a few dollars a month.",
       tituloApps: "Explore part of my portfolio", abrir: "Open",
-      tipo_app: "Web app", tipo_jogo: "Game", tipo_extensao: "Firefox extension", tipo_portal: "News portal", tipo_plataforma: "Platform",
+      tipo_app: "Web app", tipo_android: "Android app", tipo_jogo: "Game", tipo_extensao: "Firefox extension", tipo_portal: "News portal", tipo_plataforma: "Platform",
       tituloPrivacidade: "Privacy",
       privacidade: "Jarvis is an AI assistant. Calls are not recorded. The text of the conversation (chat messages and what you say to Jarvis) stays in the service's technical logs for up to 14 days and is then deleted automatically. If you leave a message, your name, WhatsApp number and reason are sent to Ary by email, so he can reply. Please don't share sensitive data.",
       rodape: "Ary Ribeiro"
@@ -46,7 +46,7 @@
       projeto2: "O Jarvis, assistente de IA, fala inglês, português e espanhol. Quando estou disponível, ele passa a conversa para mim; senão, anota um recado e eu respondo pelo WhatsApp.",
       projeto3: "Freios de custo em tempo real e um disjuntor automático de orçamento mantêm tudo em poucos dólares por mês.",
       tituloApps: "Confira parte do meu portfólio", abrir: "Abrir",
-      tipo_app: "Web app", tipo_jogo: "Jogo", tipo_extensao: "Extensão do Firefox", tipo_portal: "Portal de notícias", tipo_plataforma: "Plataforma",
+      tipo_app: "Web app", tipo_android: "App Android", tipo_jogo: "Game", tipo_extensao: "Extensão do Firefox", tipo_portal: "Portal de notícias", tipo_plataforma: "Plataforma",
       tituloPrivacidade: "Privacidade",
       privacidade: "O Jarvis é um assistente de IA. As ligações não são gravadas. O texto da conversa (mensagens do chat e o que você diz ao Jarvis) fica nos registros técnicos do serviço por até 14 dias e depois é apagado automaticamente. Se você deixar um recado, o seu nome, o seu WhatsApp e o motivo vão para o Ary por e-mail, para ele responder. Não compartilhe dados sensíveis.",
       rodape: "Ary Ribeiro"
@@ -66,7 +66,7 @@
       projeto2: "Jarvis, el asistente de IA, habla inglés, portugués y español. Cuando estoy disponible, me pasa la conversación; si no, toma un mensaje y respondo por WhatsApp.",
       projeto3: "Frenos de costo en tiempo real y un disyuntor automático de presupuesto mantienen todo en pocos dólares al mes.",
       tituloApps: "Conoce parte de mi portafolio", abrir: "Abrir",
-      tipo_app: "Web app", tipo_jogo: "Juego", tipo_extensao: "Extensión de Firefox", tipo_portal: "Portal de noticias", tipo_plataforma: "Plataforma",
+      tipo_app: "Web app", tipo_android: "App Android", tipo_jogo: "Juego", tipo_extensao: "Extensión de Firefox", tipo_portal: "Portal de noticias", tipo_plataforma: "Plataforma",
       tituloPrivacidade: "Privacidad",
       privacidade: "Jarvis es un asistente de IA. Las llamadas no se graban. El texto de la conversación (mensajes del chat y lo que le dices a Jarvis) queda en los registros técnicos del servicio hasta 14 días y luego se borra automáticamente. Si dejas un mensaje, tu nombre, tu WhatsApp y el motivo se envían a Ary por correo, para que te responda. No compartas datos sensibles.",
       rodape: "Ary Ribeiro"
@@ -87,7 +87,7 @@
       en: "Private video and voice calls between two people, straight from one device to the other.",
       pt: "Chamadas de vídeo e voz entre duas pessoas, direto de um aparelho ao outro, com privacidade.",
       es: "Videollamadas y llamadas de voz privadas entre dos personas, directo de un equipo al otro." } },
-    { nome: "Alarme Google Agenda 2026", tipo: "app",
+    { nome: "Alarme Google Agenda 2026", tipo: "android",
       url: "https://alarmegoogle.vercel.app/", desc: {
       en: "A real alarm for Google Calendar meetings, with secure Google sign-in, so you are never late again.",
       pt: "Um alarme de verdade para as reuniões do Google Agenda, com login seguro do Google, para não chegar atrasado.",
