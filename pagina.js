@@ -87,11 +87,11 @@
       en: "Private video and voice calls between two people, straight from one device to the other.",
       pt: "Chamadas de vídeo e voz entre duas pessoas, direto de um aparelho ao outro, com privacidade.",
       es: "Videollamadas y llamadas de voz privadas entre dos personas, directo de un equipo al otro." } },
-    { nome: "Alarme Google Agenda 2026", tipo: "android",
-      url: "https://alarmegoogle.vercel.app/", desc: {
-      en: "A real alarm for Google Calendar meetings, with secure Google sign-in, so you are never late again.",
-      pt: "Um alarme de verdade para as reuniões do Google Agenda, com login seguro do Google, para não chegar atrasado.",
-      es: "Una alarma de verdad para las reuniones de Google Calendar, con inicio de sesión seguro de Google." } },
+    { nome: "Ary CCP for Amazon Connect", tipo: "android",
+      url: "https://aryccp.com/", desc: {
+      en: "Android app that works with Amazon Connect: agents stay Available and answer calls, chats and WhatsApp on their phone, even with the screen off.",
+      pt: "App Android que funciona com o Amazon Connect: o atendente fica Disponível e atende ligações, chats e WhatsApp pelo celular, mesmo com a tela apagada.",
+      es: "App Android que funciona con Amazon Connect: el agente queda Disponible y atiende llamadas, chats y WhatsApp desde el celular, incluso con la pantalla apagada." } },
     { nome: "Ribeiro Draw!", tipo: "app", url: "https://ribeiro-draw.vercel.app/", desc: {
       en: "Collaborative whiteboard with 1,000 icons, 810 of them official AWS architecture icons. Opens and saves draw.io files.",
       pt: "Quadro colaborativo com 1.000 ícones, 810 deles oficiais de arquitetura AWS. Abre e salva arquivos do draw.io.",
