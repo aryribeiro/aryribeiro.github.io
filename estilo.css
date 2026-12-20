@@ -22,6 +22,17 @@
 ::-webkit-scrollbar-thumb { background: #4a5568; border-radius: 6px; border: 3px solid #0b1220; }
 ::-webkit-scrollbar-thumb:hover { background: #64748b; }
 ::-webkit-scrollbar-corner { background: #0b1220; }
+/* Cursores próprios (Ary 20/12): seta e mão na cor da barra de rolagem, gerados por scripts/cursores.py
+   (PNG 32 px + @2x). Ponto de clique: seta (5,4), mão (12,4). Cursor do sistema como reserva se a imagem falhar;
+   caminho absoluto para valer igual no chat/chat.css. Alto contraste do Windows: volta aos cursores do sistema. */
+:root {
+  --cursor-seta: image-set(url("/img/cursor/seta.png?v=20261220a") 1x, url("/img/cursor/seta@2x.png?v=20261220a") 2x) 5 4, default;
+  --cursor-mao: image-set(url("/img/cursor/mao.png?v=20261220a") 1x, url("/img/cursor/mao@2x.png?v=20261220a") 2x) 12 4, pointer;
+}
+@media (forced-colors: active) { :root { --cursor-seta: auto; --cursor-mao: pointer; } }
+html { cursor: var(--cursor-seta); }
+a[href], button:not(:disabled), [role="button"], label[for], summary, select { cursor: var(--cursor-mao); }
+textarea, input:not([type="button"]):not([type="submit"]):not([type="checkbox"]):not([type="radio"]) { cursor: text; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; background: var(--fundo); color: var(--texto);
@@ -39,7 +50,7 @@ img, svg { display: block; }
 }
 .idiomas { display: flex; gap: 8px; }
 .idiomas button {
-  padding: 4px; border: 2px solid transparent; border-radius: 8px; background: transparent; cursor: pointer; line-height: 0;
+  padding: 4px; border: 2px solid transparent; border-radius: 8px; background: transparent; cursor: var(--cursor-mao); line-height: 0;
 }
 .idiomas button svg { width: 30px; height: 20px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .15); }
 .idiomas button[aria-pressed="true"] { border-color: var(--acento); }
@@ -63,7 +74,7 @@ h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; margin: 0; letter-
 .acoes { display: flex; flex-wrap: wrap; gap: 12px; }
 .botao {
   display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 999px; font: inherit;
-  font-weight: 600; text-decoration: none; cursor: pointer; border: 2px solid var(--camisa); color: var(--camisa); background: transparent;
+  font-weight: 600; text-decoration: none; cursor: var(--cursor-mao); border: 2px solid var(--camisa); color: var(--camisa); background: transparent;
 }
 .botao.primario { background: var(--acento); border-color: var(--acento); color: var(--acento-texto); }
 .botao:hover { filter: brightness(1.06); }

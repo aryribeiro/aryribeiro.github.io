@@ -25,7 +25,7 @@
 
 .chat-ary-lancador {
   position: fixed; right: 16px; bottom: 16px; z-index: 1000;
-  width: 56px; height: 56px; border-radius: 50%; border: 0; cursor: pointer;
+  width: 56px; height: 56px; border-radius: 50%; border: 0; cursor: var(--cursor-mao, pointer);
   background: var(--chat-ary-destaque); color: var(--chat-ary-destaque-texto);
   box-shadow: 0 6px 20px rgba(0, 0, 0, .25); display: grid; place-items: center;
 }
@@ -52,7 +52,7 @@
 .chat-ary-marca { display: flex; flex-direction: column; flex: 1; min-width: 0; }
 .chat-ary-marca span { font-size: 12px; opacity: .9; }
 .chat-ary-topo button {
-  border: 0; background: transparent; color: inherit; cursor: pointer; font: inherit; border-radius: 8px;
+  border: 0; background: transparent; color: inherit; cursor: var(--cursor-mao, pointer); font: inherit; border-radius: 8px;
 }
 .chat-ary-encerrar { font-size: 12px; padding: 4px 8px; border: 1px solid currentColor !important; }
 .chat-ary-fechar { font-size: 24px; line-height: 1; width: 32px; height: 32px; }
@@ -73,7 +73,7 @@
 .chat-ary-rapidos { display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 14px 8px; }
 .chat-ary-rapido, .chat-ary-comecar {
   border: 1px solid var(--chat-ary-destaque); background: transparent; color: var(--chat-ary-destaque);
-  border-radius: 999px; padding: 8px 14px; cursor: pointer; font: inherit; font-size: 14px; min-height: 40px;
+  border-radius: 999px; padding: 8px 14px; cursor: var(--cursor-mao, pointer); font: inherit; font-size: 14px; min-height: 40px;
 }
 .chat-ary-comecar {
   margin: 4px 14px 10px; background: var(--chat-ary-destaque); color: var(--chat-ary-destaque-texto); font-weight: 600;
@@ -86,7 +86,7 @@
   border: 1px solid var(--chat-ary-borda); background: var(--chat-ary-fundo); color: var(--chat-ary-texto);
 }
 .chat-ary-enviar {
-  border: 0; border-radius: 10px; padding: 0 14px; cursor: pointer; font: inherit; font-weight: 600;
+  border: 0; border-radius: 10px; padding: 0 14px; cursor: var(--cursor-mao, pointer); font: inherit; font-weight: 600;
   background: var(--chat-ary-destaque); color: var(--chat-ary-destaque-texto);
 }
 .chat-ary-rodape { margin: 0; padding: 6px 14px 10px; font-size: 11px; color: var(--chat-ary-suave); }
